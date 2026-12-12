@@ -10,7 +10,7 @@ importers:
     devDependencies:
       '@antora-supplemental/facto-stack':
         specifier: github:antora-supplemental/facto-stack#v0.5
-        version: https://codeload.github.com/antora-supplemental/facto-stack/tar.gz/f701d1e9dcc4c19ad1d3f419ae7d0bf58607fc01(@antora/site-generator@3.2.2)(@asciidoctor/core@2.2.9)
+        version: https://codeload.github.com/antora-supplemental/facto-stack/tar.gz/2b957ec3805c5d9b90ad533360ec237500c46d82(@antora/site-generator@3.2.2)(@asciidoctor/core@2.2.9)
       antora:
         specifier: ^3.1.14
         version: 3.2.2
@@ -107,9 +107,9 @@ packages:
       '@antora/site-generator':
         optional: true
 
-  '@antora-supplemental/facto-stack@https://codeload.github.com/antora-supplemental/facto-stack/tar.gz/f701d1e9dcc4c19ad1d3f419ae7d0bf58607fc01':
-    resolution: {tarball: https://codeload.github.com/antora-supplemental/facto-stack/tar.gz/f701d1e9dcc4c19ad1d3f419ae7d0bf58607fc01}
-    version: 0.5.14
+  '@antora-supplemental/facto-stack@https://codeload.github.com/antora-supplemental/facto-stack/tar.gz/2b957ec3805c5d9b90ad533360ec237500c46d82':
+    resolution: {tarball: https://codeload.github.com/antora-supplemental/facto-stack/tar.gz/2b957ec3805c5d9b90ad533360ec237500c46d82}
+    version: 0.5.15
     hasBin: true
 
   '@antora-supplemental/glossary@https://codeload.github.com/antora-supplemental/antora-glossary/tar.gz/f3e82be486994eeb3e732b8bbc73baab37713b5b':
@@ -235,9 +235,9 @@ packages:
       '@antora/site-generator':
         optional: true
 
-  '@antora-supplemental/site-nav-tree@https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/218c494e27b18d3fd9924fe4fe553f3946ddbfc7':
-    resolution: {tarball: https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/218c494e27b18d3fd9924fe4fe553f3946ddbfc7}
-    version: 0.6.17
+  '@antora-supplemental/site-nav-tree@https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/fa99212a8f450307d3ccf42bb133fdcbde2b8b71':
+    resolution: {tarball: https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/fa99212a8f450307d3ccf42bb133fdcbde2b8b71}
+    version: 0.6.18
     engines: {node: '>=18'}
     peerDependencies:
       '@antora/site-generator': '>=3.1.0'
@@ -966,7 +966,7 @@ snapshots:
     optionalDependencies:
       '@antora/site-generator': 3.2.2
 
-  '@antora-supplemental/facto-stack@https://codeload.github.com/antora-supplemental/facto-stack/tar.gz/f701d1e9dcc4c19ad1d3f419ae7d0bf58607fc01(@antora/site-generator@3.2.2)(@asciidoctor/core@2.2.9)':
+  '@antora-supplemental/facto-stack@https://codeload.github.com/antora-supplemental/facto-stack/tar.gz/2b957ec3805c5d9b90ad533360ec237500c46d82(@antora/site-generator@3.2.2)(@asciidoctor/core@2.2.9)':
     dependencies:
       '@antora-supplemental/antora-local-content-sources': https://codeload.github.com/antora-supplemental/antora-local-content-sources/tar.gz/316866dbc0f59ccc8c0ef78e648e6ede05adbac3
       '@antora-supplemental/antora-search-chat': https://codeload.github.com/antora-supplemental/antora-search-chat/tar.gz/20edd1408c1cbe958a54e59ccd4d7cb22914b8b2(@antora/lunr-extension@1.0.0-alpha.13)
@@ -994,7 +994,7 @@ snapshots:
       '@antora-supplemental/page-edit': https://codeload.github.com/antora-supplemental/page-edit/tar.gz/95824e728723a13d5393cdefd180d26c08bc0c31(@antora/site-generator@3.2.2)
       '@antora-supplemental/playbook-pin-auditor': https://codeload.github.com/antora-supplemental/playbook-pin-auditor/tar.gz/e69ed07331a20705efc3671a360c372224722e81
       '@antora-supplemental/related-docs': https://codeload.github.com/antora-supplemental/related-docs/tar.gz/2a8e5bd9a09efe1b5b6f142eab5dec6e4d78205e(@antora/site-generator@3.2.2)
-      '@antora-supplemental/site-nav-tree': https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/218c494e27b18d3fd9924fe4fe553f3946ddbfc7(@antora/site-generator@3.2.2)
+      '@antora-supplemental/site-nav-tree': https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/fa99212a8f450307d3ccf42bb133fdcbde2b8b71(@antora/site-generator@3.2.2)
       '@antora-supplemental/soft-nav-page-toc': https://codeload.github.com/antora-supplemental/soft-nav-page-toc/tar.gz/a1d118d3346a6406e80db611c2b108faed4ce078(@antora/site-generator@3.2.2)
       '@antora-supplemental/stale-page': https://codeload.github.com/antora-supplemental/stale-page/tar.gz/05efa1d95840aa27b7c84d5d57cce7f8c1d659fa
       '@antora-supplemental/triage-ux-kit': https://codeload.github.com/antora-supplemental/triage-ux-kit/tar.gz/4673deee28bb41133497a0f92fc0d7174043c0a7
@@ -1079,7 +1079,7 @@ snapshots:
     optionalDependencies:
       '@antora/site-generator': 3.2.2
 
-  '@antora-supplemental/site-nav-tree@https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/218c494e27b18d3fd9924fe4fe553f3946ddbfc7(@antora/site-generator@3.2.2)':
+  '@antora-supplemental/site-nav-tree@https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/fa99212a8f450307d3ccf42bb133fdcbde2b8b71(@antora/site-generator@3.2.2)':
     dependencies:
       '@antora/site-generator': 3.2.2
 
