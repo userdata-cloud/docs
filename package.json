@@ -7,7 +7,7 @@
     "build": "antora --fetch antora-playbook.yml"
   },
   "devDependencies": {
-    "@antora-supplemental/facto-stack": "github:antora-supplemental/facto-stack#v0.5.1",
+    "@antora-supplemental/facto-stack": "github:antora-supplemental/facto-stack#v0.5",
     "antora": "^3.1.14"
   }
 }
