@@ -1,2 +1,4 @@
 * xref:index.adoc[Overview]
 * xref:changelog.adoc[Changelog]
+** xref:changelog/org.adoc[Org-wide Changelog]
+** xref:changelog/site.adoc[Docs Site Changelog]

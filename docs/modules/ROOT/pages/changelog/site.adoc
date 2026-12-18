@@ -1,0 +1,38 @@
+= Docs Site Changelog
+:navtitle: Docs Site
+:changelog-scope: site
+:toclevels: 3
+:description: Timeline of functional changes to the userdata.cloud documentation hub.
+:keywords: changelog, docs site changelog, facto-stack, valentus, antora, userdata.cloud
+
+Changes to the userdata.cloud documentation hub infrastructure (`userdata-cloud/docs`, Facto stack, Valentus theme, and related-docs linking). For org-wide milestones see xref:changelog/org.adoc[Org-wide Changelog]; for the auto-aggregated combined view see xref:../changelog.adoc[Combined Changelog].
+
+== 2026-12-18
+
+=== Four-scope changelog hub and changelog-aggregator
+
+* Configured `@antora-supplemental/changelog-aggregator` via `@antora-supplemental/facto-stack` (`v0.5.18`), emitting `/changelog-feed.json`.
+
+== 2026-12-12
+
+=== Rolling Facto v0.5 and Valentus v4
+
+* Switched from exact pins Facto `v0.5.1` and Valentus `v4.3.3` to the rolling line tags Facto `v0.5` (currently 0.5.14) and Valentus `v4` (currently 4.3.10), and refreshed the lockfile. Future patch releases on the same line arrive on the next lockfile refresh without editing the pins.
+
+== 2026-11-13
+
+=== Theme contrast
+
+* The docs theme uses the site mark, Sora, and the same slate and violet as userdata.cloud. The violet is a step darker in light mode and a step lighter in dark mode so body links and the current nav item clear the contrast check.
+
+=== Team docs link
+
+* `@antora-supplemental/related-docs` lists the member site on every public page. Detail: xref:changelog-details/history/2026-11-13 - team docs link.adoc[team docs link].
+* The link target is https://team.docs.userdata.cloud/[team.docs.userdata.cloud]. Sign-in is Cloudflare Access for members of the userdata-cloud GitHub organization.
+* The market plan stays on that site. This hub does not publish those pages.
+
+== 2026-11-12
+
+=== Docs hostname
+
+* The hub is served at https://docs.userdata.cloud/. The DNS record is not proxied, so GitHub Pages can issue the certificate.

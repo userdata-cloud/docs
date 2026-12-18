@@ -1,0 +1,22 @@
+satellites:
+  - repo: userdata-cloud/agent-rules
+    title: userdata.cloud Agent Rules
+    url: https://github.com/userdata-cloud/agent-rules
+    changelogUrl: https://github.com/userdata-cloud/agent-rules/blob/main/CHANGELOG.adoc
+    section: Agent Rules
+    latestDate: "2026-11-20"
+    summary: Docs template pointer.
+  - repo: userdata-cloud/.github
+    title: userdata.cloud Org Profile
+    url: https://github.com/userdata-cloud/.github
+    changelogUrl: https://github.com/userdata-cloud/.github/blob/main/CHANGELOG.adoc
+    section: Org Config
+    latestDate: "2026-11-20"
+    summary: Docs template pointer.
+  - repo: userdata-cloud/userdata-cloud.github.io
+    title: userdata.cloud Website
+    url: https://github.com/userdata-cloud/userdata-cloud.github.io
+    changelogUrl: https://github.com/userdata-cloud/userdata-cloud.github.io/blob/main/CHANGELOG.adoc
+    section: Organization Website
+    latestDate: "2026-11-12"
+    summary: Public organization site and SolidStart build.

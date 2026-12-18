@@ -1,0 +1,22 @@
+= Org-wide Changelog
+:navtitle: Org-wide Changelog
+:changelog-scope: org
+:toclevels: 3
+:description: Notable organization-wide updates across userdata.cloud.
+:keywords: changelog, org-wide changelog, userdata.cloud
+:page-aliases: home::changelog/org-wide.adoc
+
+This page is the org-wide changelog for userdata.cloud. For Docs Site infrastructure changes see xref:changelog/site.adoc[Docs Site Changelog]; for the auto-aggregated combined view across all scopes see xref:../changelog.adoc[Combined Changelog].
+
+== 2026-12-18
+
+=== Four-scope changelog layout
+
+* Adopted `@antora-supplemental/changelog-aggregator` (`facto-stack` `v0.5.18`), splitting hub history into `changelog/org.adoc`, `changelog/site.adoc`, and `docs/satellites.yml`.
+
+== 2026-11-12
+
+=== Hub and vault component
+
+* This repository publishes the organization docs with Antora.
+* The vault repository contributes the `vault` component, including the page for what to build first.
